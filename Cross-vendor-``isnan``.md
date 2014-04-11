@@ -28,7 +28,7 @@ One should then use the macro ``not_a_number`` in-place of any ``isnan`` flavour
 In c++11, it is also possible to define a function that takes only arithmetic type, thus obviating
 the need for a macro:
 
-```cpp
+```c++
 @ISNAN_HEADERS@
 #include <type_traits>
 
