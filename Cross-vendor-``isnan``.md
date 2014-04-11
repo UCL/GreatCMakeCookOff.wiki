@@ -17,7 +17,7 @@ Two cmake variables are defined:
 
 They can be used as follows in a the configuration file ``config.h.in``:
 
-```cpp
+```c++
 @ISNAN_HEADERS@
 
 #define not_a_number(X) @ISNAN_VARIATION@
