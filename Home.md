@@ -7,5 +7,13 @@ This is a repository of useful and less than useful `CMake` recipes.  It is dist
 The information in this wiki currently holds for the `refactor` branch only.
 
 * [[Adding this repository to a cmake project]]
+* [[Find or install a package, aka lookup]]
 * [[CPP11]]
 * [[Cross vendor ``isnan``]]
+* [[Cross vendor aligned allocations]]
+* [[Getting version and git hashes]]
+* [[Python virtual environment]]
+* [[*find_package* for python modules]]
+* [[Target for copying files]]
+* [[Testing CMake scripts]]
+* [[Extra FindSomething]]
