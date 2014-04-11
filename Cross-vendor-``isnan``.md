@@ -17,11 +17,11 @@ Two cmake variables are defined:
 
 They can be used as follows in a the configuration file ``config.h.in``:
 
-``cpp
+```cpp
 @ISNAN_HEADERS@
 
 #define not_a_number(X) @ISNAN_VARIATION@
-``
+```
 
 One should then use the macro ``not_a_number`` in-place of any ``isnan`` flavour.
 
