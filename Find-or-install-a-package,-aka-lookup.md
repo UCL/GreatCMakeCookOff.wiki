@@ -14,12 +14,12 @@ lookup_package(<name>    # Name for find_package and lookup recipe files
    [KEEP]                # Keep the external project in the build tree after installation.
                          # By default, once it is detected in a subsequent CMake step, 
                          # it is forgotten, and hence not rebuilt.
+   [...]                 # Arguments passed on to `find_package`.
    [ARGUMENTS <list>]    # Arguments specific to the look up recipe.
                          # They will be available inside the recipe under the variable
                          # ${name}_ARGUMENTS. Lookup recipes also have access to EXTERNAL_ROOT,
                          # a variable specifying a standard location for external projects in the
                          # build tree
-   [...]                 # Arguments passed on to `find_package`.
 )
 ~~~~
 
