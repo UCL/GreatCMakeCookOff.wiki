@@ -8,3 +8,4 @@ The information in this wiki currently holds for the `refactor` branch only.
 
 * [[Adding this repository to a cmake project]]
 * [[CPP11]]
+* [[Cross vendor ``isnan``]]
