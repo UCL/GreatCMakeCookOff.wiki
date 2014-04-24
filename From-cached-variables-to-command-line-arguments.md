@@ -4,7 +4,7 @@ It is useful to pass previously determined configurations, say the blas librarie
 include(CachedVariables)
 cached_variables(
     <OUTVAR>  # name of the output variable
-    <PATTERN> # Pattern the variables should match, e.g. "BLAS_.*
+    <PATTERN> # Pattern the variables should match, e.g. "BLAS_.*"
 )
 ```
 
