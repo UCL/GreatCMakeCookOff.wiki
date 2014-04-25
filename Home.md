@@ -17,4 +17,5 @@ The information in this wiki currently holds for the `refactor` branch only.
 * [[Target for copying files]]
 * [[Testing CMake scripts]]
 * [[From cached variables to command-line arguments]]
+* [[Environment scripts]]
 * [[Extra FindSomething]]
