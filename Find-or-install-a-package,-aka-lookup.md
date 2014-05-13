@@ -11,6 +11,11 @@ lookup_package(<name>    # Name for find_package and lookup recipe files
    [DOWNLOAD_BY_DEFAULT] # Always dowload, build, and install package locally. Does not look for
                          # pre-installed packages. This ensures the external project is always
                          # compiled specifically for this project.
+   [CHECK_EXTERNAL]      # Makes it possible to cache the external project builds.
+                         # If this option and DOWNLOAD_BY_DEFAULT are both set, then it will look
+                         # for the package in the directory defined by EXTERNAL_ROOT.
+                         # If DOWNLOAD_BY_DEFAULT is *not* set, then this option does nothing.
+                         # It is a convenience options for developers. 
    [KEEP]                # Keep the external project in the build tree after installation.
                          # By default, once it is detected in a subsequent CMake step, 
                          # it is forgotten, and hence not rebuilt.
