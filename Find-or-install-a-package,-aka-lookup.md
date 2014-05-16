@@ -111,7 +111,7 @@ In practice, the look-up process is as follows for any given package:
 
 ~~~
 1. If lookup recipe has already been executed:
-       - if there a POST_LOOKUP hook exists, execute it
+       - if a POST_LOOKUP hook exists, execute it
 2. If DOWNLOAD_BY_DEFAULT is False:
        - execute find_package(...)
    Otherwise, if CHECK_EXTERNAL is True:
