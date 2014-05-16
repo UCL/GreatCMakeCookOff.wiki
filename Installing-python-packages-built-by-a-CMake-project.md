@@ -2,9 +2,9 @@ CMake can be used to create python packages. However, it is not always straightf
 
 ```CMake
 include(PythonInstall)
-install_python(... # Same arguments as CMake's install
-
-DESTINATION package/subpackage
+install_python(
+    ... # Same arguments as CMake's install
+    DESTINATION package/subpackage
 )
 ```
 
