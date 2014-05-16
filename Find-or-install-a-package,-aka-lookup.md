@@ -94,3 +94,31 @@ add_recursive_cmake_step(<name> # Still the same package name
                    # making this step the last.
 )
 ~~~
+
+
+Finally, it is possible to add a post-lookup hook: a script that is executed if and only if the package is to be downloaded through look-up. It is executed on the second and subsequent call to cmake. In practice, this means it likely requires a recursive cmake step as given above. It can be used, for instance, to add install targets/scripts, or modify/add variables for whatever purpose. The hooks will be executed *prior* to trying to find the looked up packages. The process is to make a call to the 
+
+~~~CMake
+write_lookup_hook(<hook>   # hook=POST_LOOKUP for now, other hooks may follow
+  <package>                # Same package name as the recipe from which this is called
+  "line1\n"                # Will be written to a CMake script as is
+  "line2\n"
+  ...
+)
+~~~
+
+In practice, the look-up process is as follows for any given package:
+
+~~~
+1. If lookup recipe has already been executed:
+       - if there a POST_LOOKUP hook exists, execute it
+2. If DOWNLOAD_BY_DEFAULT is False:
+       - execute find_package(...)
+   Otherwise, if CHECK_EXTERNAL is True:
+       - change the root to EXTERNAL_ROOT. This means packages/library/paths are found only within the directory pointed to EXTERNAL_ROOT.
+       - do find_package(...)
+       - undo root setup
+3. If the package was not found:
+       - look for a recipe. An error is thrown if no recipe is found.
+       - execute the recipe (via include) 
+~~~
