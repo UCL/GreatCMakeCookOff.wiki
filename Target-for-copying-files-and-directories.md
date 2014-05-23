@@ -16,7 +16,7 @@ add_copy_directory(mynewtarget path/to/this/directory
 
 A few options are available, as described below:
 
-```
+```cmake
 add_copy_files(
    <target>                          -- target name
    [DESTINATION <destination>]       -- directory where files will be copied
