@@ -15,7 +15,7 @@ The information in this wiki currently holds for the `refactor` branch only.
 * [[Getting version and git hashes]]
 * [[Python virtual environment]]
 * [[*find_package* for python modules]]
-* [[Target for copying files]]
+* [[Target for copying files and directories]]
 * [[Testing CMake scripts]]
 * [[From cached variables to command-line arguments]]
 * [[Environment scripts]]
