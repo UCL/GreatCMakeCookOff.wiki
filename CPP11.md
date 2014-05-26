@@ -50,4 +50,5 @@ the user. The script can be activated with a one liner.
 include("path/to/cookoff/AddCPP11Flags.cmake")
 ```
 
+**NOTE:** The extra flags are added to ``CMAKE_CXX_FLAGS`` and stored in ``CXX11_FLAGS``.
 **NOTE:** On windows + visual studio, disables warnings 4251 and ups fake variadic templates to 10.
