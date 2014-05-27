@@ -9,4 +9,5 @@
     - `NPY_ARRAY_C_CONTIGUOUS` vs `NPY_C_CONTIGUOUS` macros
     - `npy_long_double` exists and is different from `npy_double`
     - `npy_bool` exists and is different from `npy_ubyte`
+* NumpyMKL: MKL libraries linked to by Numpy. For unixes only.
 * CoherentPython: Looks for a *consistent* set of python interpreter and libraries.
