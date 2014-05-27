@@ -1,4 +1,4 @@
-In order to run newly compiled programs in the build directory, it is generally useful to set the `LD_LIBRARY_PATH` (and `DYLD_LIBRARY_PATH` on Macs) to point towards the location of external or internal libraries. To this end, there are two new functions:
+In order to run newly compiled programs in the build directory, it is generally useful to set the `LD_LIBRARY_PATH` (and `DYLD_LIBRARY_PATH` on Macs) to point towards the location of external or internal libraries. To this end, there are three new functions:
 
 ```cmake
 add_to_ld_path(<PATH0> # Add PATH to (DY)LD_LIBRARY_PATH 
@@ -7,7 +7,8 @@ add_to_ld_path(<PATH0> # Add PATH to (DY)LD_LIBRARY_PATH
 )
 add_to_py_paths(<PATHS>) # Add PATH to PYTHONPATH
 ```
-These two functions create files in `${CMAKE_BINARY_DIR}/paths` with one directory per line. These files can be edited by hand or by other scripts. When using `add_to_*path`, paths are unique.
+These two functions create files in `${CMAKE_BINARY_DIR}/paths` with one directory per line. These files can be edited by hand or by other scripts. When using `add_to_*path`, paths are unique. 
+Environment scripts are created using the following function:
 
 ```cmake
 create_environment(
