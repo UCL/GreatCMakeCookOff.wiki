@@ -14,6 +14,7 @@ Environment scripts are created using the following function:
 create_environment(
   [PATH <path/to/script>]            # Name of the script to create
                                      # Defaults to envscript.sh
+  [SCRIPT <path/to/template]         # File to use as a template (call to configure_file)
   [EXECUTABLE <path/to/executable>]  # An executable to ... execute
   [WORKING_DIRECTORY <wd>]           # A directory to navigate to before execution
   [PYTHON]                           # Also changes PYTHONPATH
