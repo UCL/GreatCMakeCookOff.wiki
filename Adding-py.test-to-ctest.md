@@ -1,5 +1,6 @@
 A function is provided to run [py.test](http://pytest.org/latest/) through the ctest runner.
 This is a two step process:
+
 1. Find or install py.test, as well as a script to run it inside the build directory
 2. Add the tests
 
@@ -20,8 +21,8 @@ setup_pytest(
 add_pytest(
    <sources or  patterns> # the test files themselves
    [WORKING_DIRECTORY <path>]
-   [PREFIX <prefix>] # A test "test_this.py" will appear in cmake as "${prefix}.this"
-                     # Prefix is empty by default
+   [PREFIX <prefix>] # A test "test_this.py" will appear in cmake
+                     #  as "${prefix}.this". Prefix is empty by default
    [LABELS <label> <label>] # Additional labels on top of "python" and "py.test"
    [CMDLINE <arg> <arg>] # Commandline arguments to pass to py.test
    [EXCLUDE <source> <source>] # Sources or patterns to exclude from testing
