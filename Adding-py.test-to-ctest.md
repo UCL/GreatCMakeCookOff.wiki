@@ -19,12 +19,18 @@ setup_pytest(
 
 # Add tests
 add_pytest(
-   <sources or  patterns> # the test files themselves
+   # Source files or patterns to discover test files
+   # could be "test_*.py this.py"
+   <sources or  patterns>
+   # Sources or patterns to exclude from testing
+   [EXCLUDE <source> <source>]
    [WORKING_DIRECTORY <path>]
-   [PREFIX <prefix>] # A test "test_this.py" will appear in cmake
-                     #  as "${prefix}.this". Prefix is empty by default
-   [LABELS <label> <label>] # Additional labels on top of "python" and "py.test"
-   [CMDLINE <arg> <arg>] # Commandline arguments to pass to py.test
-   [EXCLUDE <source> <source>] # Sources or patterns to exclude from testing
+   # A test "test_this.py" will appear in cmake as "${prefix}.this"
+   # Prefix is empty by default
+   [PREFIX <prefix>]
+   # Additional labels on top of "python" and "py.test"
+   [LABELS <label> <label>]
+   # Commandline arguments to pass to py.test
+   [CMDLINE <arg> <arg>]
 )
 ~~~
