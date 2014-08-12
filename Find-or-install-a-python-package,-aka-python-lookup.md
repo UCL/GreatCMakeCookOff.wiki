@@ -1,4 +1,4 @@
-First checks if the given python package is already available. If not, it uses easy_install to install it.
+First checks if the given python package is already available. If not, it first tries to install it using pip, and then using easy_install.
 
 ```CMake
 include(PythonPackageLookup)
