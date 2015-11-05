@@ -9,7 +9,7 @@ The information in this wiki currently holds for the `refactor` branch only.
 * [[Adding this repository to a cmake project]]
 * [[Find or install a package, aka lookup]]
 * [[Find or install a python package, aka python lookup]]
-* [[CPP11]]
+* [[CPP11]] (CMake > 3.0 now provides target_compile_feature to do this)
 * [[Cross vendor ``isnan``]]
 * [[Cross vendor aligned allocations]]
 * [[Getting version and git hashes]]
