@@ -14,6 +14,7 @@ list(APPEND CMAKE_MODULE_PATH Path/to/cookoff)
 include(AddCPP11Flags)
 
 # The following will print out all available features.
+include(CheckCXX11Features)
 cxx11_find_all_features(ALL_FEATURES)
 message(STATUS "[c++11] features we can check for: ${ALL_FEATURES}")
 
