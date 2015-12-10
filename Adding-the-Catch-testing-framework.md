@@ -1,7 +1,7 @@
 [Catch](https://github.com/philsquared/Catch) is a simple testing framework.
 This script makes it easy to integrate it with CMake. In its simplest version:
 
-~~~CMake
+~~~
 include(AddCatchTest)
 enable_testing()
 add_catch_test(mytest)
@@ -11,7 +11,7 @@ This will download Catch if it not found, create a test, and add it to the CTest
 
 There are several options:
 
-~~~Bash
+~~~
 add_catch_test(<name>       # The test will be called test_<name>
    [source1 source2...]     # Sources for the test. Defaults to ``<name>.cc`` if no sources are given.
    [NOMAIN]                 # By default, a standard main is added to the test.
@@ -34,7 +34,7 @@ If the variable ``CATCH_JUNIT`` is defined and true, then ctest will output in J
 
 Additionally, it is possible to re-add a test with a specific seed. This is convenient if a seed is known to give trouble.
 
-~~~CMake
+~~~
 add_catch_test_with_seed(<name>  # Name of the test instance
    <exec>                   # Executable of the test, generally test_<name>
    <seed>                   # A number
