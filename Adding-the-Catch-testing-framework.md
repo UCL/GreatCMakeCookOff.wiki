@@ -11,15 +11,7 @@ This will download Catch if it not found, create a test, and add it to the CTest
 
 There are several options:
 
-
- cmake_parse_arguments(catch
-    "NOMAIN;NOTEST;NOCATCHLABEL"
-    "SEED;WORKING_DIRECTORY"
-    "LIBRARIES;DEPENDS;INCLUDES;LABELS;ARGUMENTS"
-    ${ARGN}
-  )
-
-~~~CMake
+~~~Bash
 add_catch_test(<name>       # The test will be called test_<name>
    [source1 source2...]     # Sources for the test. Defaults to ``<name>.cc`` if no sources are given.
    [NOMAIN]                 # By default, a standard main is added to the test.
