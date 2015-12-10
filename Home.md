@@ -23,3 +23,4 @@ The information in this wiki currently holds for the `refactor` branch only.
 * [[Extra FindSomething]]
 * [[Installing python packages built by a CMake project]] 
 * [[Creating python packages]]
+* [[Adding the Catch testing framework]]
