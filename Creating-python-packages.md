@@ -13,7 +13,7 @@ add_python_module(moduleName # Fully qualified name of the module, e.g "my.modul
 [source files] # Source files or patterns (e.g "this.py" "*.pyx")
 [INSTALL|NOINSTALL] # Do/don't install package when doing make install
 [CPP]       # cython extensions are c++
-[NOCONFIG]  # If absend, *.in.* are passed through configure_file(... ... @ONLY)
+[NOCONFIG]  # If absent, *.in.* are passed through configure_file(... ... @ONLY)
 [FAKE_INIT] # Adds an empty __init__.py file in my/module directory. Useful 
             # for submodules with tests only
 [HEADER_DESTINATION <destination>] # Directory where headers should go
@@ -22,6 +22,7 @@ add_python_module(moduleName # Fully qualified name of the module, e.g "my.modul
 [SOURCES <source files and patterns>]    # Another way to specify sources
 [EXCLUDE <excluded files and patterns>]  # Files/pattern to exclude from source files
 [LIBRARIES <targets or libraries>]       # Libraries to link with the extension
+[OBJECTS $<TARGET_OBJECTS:A> ...]        # Adds OBJECT libraries to the C/Cython extension
 )
 ~~~~
 
