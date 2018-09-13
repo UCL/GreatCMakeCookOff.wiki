@@ -2,6 +2,7 @@
 This script makes it easy to integrate it with CMake. In its simplest version:
 
 ~~~
+find_packages(Catch 2.3.0 EXACT) # If a particular version is required.
 include(AddCatchTest)
 enable_testing()
 add_catch_test(mytest)
